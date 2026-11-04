@@ -107,6 +107,22 @@ window.WASTELAND_SHOWS = [
     note: ""
   },
   {
+    slug: "alma-2027-01-23",
+    date: "2027-01-23",
+    time: "20:00",
+    city: "Bristol",
+    venue: "Alma Tavern and Theatre",
+    address: "Alma Tavern and Theatre, Clifton, Bristol BS8 2HY",
+    mapUrl: "https://maps.google.com/?q=The+Alma+Tavern+%26+Theatre",
+    price: "£13",
+    priceFrom: 13,
+    ageGuidance: "16+",
+    runtime: "1 hr 40 mins incl. interval",
+    ticketUrl: "https://www.tickettailor.com/events/almatheatrecompany/2513565",
+    status: "on-sale",
+    note: ""
+  },
+  {
     slug: "loco-klub-2027-05-12",
     date: "2027-05-12",
     time: "19:30",
