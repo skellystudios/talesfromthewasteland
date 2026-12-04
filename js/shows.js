@@ -137,6 +137,22 @@ window.WASTELAND_SHOWS = [
     ticketUrl: "https://hdfst.uk/e164209",
     status: "on-sale",
     note: ""
+  },
+  {
+    slug: "mission-theatre-2027-04-25",
+    date: "2027-04-25",
+    time: "19:30",
+    city: "Bath",
+    venue: "The Mission Theatre",
+    address: "The Mission Theatre, 32 Corn Street, Bath, BA1 1UF",
+    mapUrl: "https://maps.app.goo.gl/o3B5QE5zZtBg7xng8",
+    price: "£12",
+    priceFrom: 12,
+    ageGuidance: "16+",
+    runtime: "1 hr 40 mins incl. interval",
+    ticketUrl: "https://www.ticketsource.com/the-mission-theatre/tales-from-the-wasteland/e-eaozjxy",
+    status: "on-sale",
+    note: ""
   }
 ];
 
