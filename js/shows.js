@@ -153,6 +153,38 @@ window.WASTELAND_SHOWS = [
     ticketUrl: "https://www.ticketsource.com/the-mission-theatre/tales-from-the-wasteland/e-eaozjxy",
     status: "on-sale",
     note: ""
+  },
+  {
+    slug: "bright-fringe-2027",
+    date: "2027-05-13",
+    time: "22:00",
+    city: "Brighton Fringe - Show 1",
+    venue: "The Lantern @ ACT",
+    address: "77 St James's St, Kemptown, Brighton and Hove, Brighton BN2 1PA",
+    mapUrl: "https://maps.app.goo.gl/cwn64XAttXGhgDcB6",
+    price: "£11.50",
+    priceFrom: 11.50,
+    ageGuidance: "16+",
+    runtime: "50 mins",
+    ticketUrl: "https://www.brightonfringe.org/events/tales-from-the-wasteland-post-apocalyptic-improv/",
+    status: "on-sale",
+    note: ""
+  },
+  {
+    slug: "bright-fringe-2027",
+    date: "2027-05-14",
+    time: "16:00",
+    city: "Brighton Fringe - Show 2",
+    venue: "The Lantern @ ACT",
+    address: "77 St James's St, Kemptown, Brighton and Hove, Brighton BN2 1PA",
+    mapUrl: "https://maps.app.goo.gl/cwn64XAttXGhgDcB6",
+    price: "£11.50",
+    priceFrom: 11.50,
+    ageGuidance: "16+",
+    runtime: "50 mins",
+    ticketUrl: "https://www.brightonfringe.org/events/tales-from-the-wasteland-post-apocalyptic-improv/",
+    status: "on-sale",
+    note: ""
   }
 ];
 
